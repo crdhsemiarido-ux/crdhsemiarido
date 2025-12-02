@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Energia Limpa, Justiça Ameaçada</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      line-height: 1.6;
+      background-color: #f5f5f5;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 3px 10px rgba(0,0,0,.1);
+    }
+    h1 {
+      margin-top: 0;
+      color: #222;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    ul {
+      margin-top: 10px;
+    }
+    .subtitulo {
+      font-size: 18px;
+      color: #444;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Energia Limpa, Justiça Ameaçada</h1>
+  <p class="subtitulo">Dossiê de informações, análises, documentos, imagens e registros sobre os impactos socioambientais das eólicas offshore.</p>
+
+  <h2>📄 Textos e Documentos</h2>
+  <ul>
+    <li><a href="textos/texto1.html">Análise sobre os impactos na pesca</a></li>
+    <li><a href="textos/texto2.html">Riscos socioambientais das eólicas offshore</a></li>
+    <li><a href="textos/texto3.html">Histórico da luta das comunidades</a></li>
+  </ul>
+
+  <h2>🖼️ Galeria de Imagens</h2>
+  <ul>
+    <li><a href="imagens/foto1.jpg">Imagem 1</a></li>
+    <li><a href="imagens/foto2.jpg">Imagem 2</a></li>
+  </ul>
+
+  <h2>📚 Outros arquivos</h2>
+  <ul>
+    <li><a href="arquivos/relatorio.pdf">Relatório PDF</a></li>
+    <li><a href="arquivos/mapa.png">Mapa das áreas impactadas</a></li>
+  </ul>
+
+</div>
+
+</body>
+</html>
